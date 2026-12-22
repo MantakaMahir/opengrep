@@ -1,0 +1,15 @@
+rules:
+  - id: short-description-is-a-number
+    pattern: $X == $X
+    message: "useless comparison"
+    languages: [python]
+    severity: ERROR
+    metadata:
+      shortDescription: 3
+  - id: short-description-is-a-string
+    pattern: $X == $X
+    message: "useless comparison"
+    languages: [python]
+    severity: ERROR
+    metadata:
+      shortDescription: "some short description"
